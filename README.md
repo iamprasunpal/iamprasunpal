@@ -1,16 +1,41 @@
-<h1 align="center">Hi 👋, I'm Prasun Pal</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Web+Developer+from+Kolkata;Laravel+%7C+React+%7C+Next.js+%7C+WordPress;Building+mobile+apps+with+Flutter" alt="Web developer from Kolkata: Laravel, React, Next.js, WordPress and Flutter" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,100:7c3aed&height=200&section=header&text=Prasun%20Pal&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Web%20and%20App%20Developer&descSize=20&descAlignY=58" alt="Prasun Pal, Full-Stack Web and App Developer" />
 </p>
 
-## 🚀 About me
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=I+build+websites+that+work+for+business;Laravel+%7C+CodeIgniter+%7C+React+%7C+Next.js;WordPress+%7C+WooCommerce+%7C+Shopify;Android+and+iOS+apps;Kotlin+%7C+Swift+%7C+Flutter;Linux+servers+and+VPS+management" alt="Websites, online stores, mobile apps and server management" />
+</p>
 
-- 🌐 I build websites, admin panels and business tools
-- 🛒 I work with WordPress, WooCommerce and Shopify
-- 🐧 I manage Linux and VPS servers
-- 📱 I also work on mobile apps with Flutter
-- 📍 Based in Kolkata, India
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=iamprasunpal&style=for-the-badge&color=7aa2f7" alt="Profile views" />
+  <a href="https://github.com/iamprasunpal?tab=followers"><img src="https://img.shields.io/github/followers/iamprasunpal?style=for-the-badge&logo=github&color=bb9af7" alt="GitHub followers" /></a>
+  <img src="https://img.shields.io/badge/Kolkata-India-ff9e64?style=for-the-badge" alt="Kolkata, India" />
+</p>
+
+## 👋 About me
+
+I'm a full-stack developer from Kolkata, India. I build websites, online stores, business software and mobile apps, and I look after the servers they run on.
+
+- 💼 Most of my work is for clients, so it lives in **private repositories**
+- 🧩 I work across the whole project: design, frontend, backend, database and deployment
+- 🗓️ On GitHub since **2016**
+
+## 💡 What I do
+
+| | Service | Details |
+|:---:|---|---|
+| 🌐 | **Websites** | Fast, responsive business sites and redesigns |
+| 🛒 | **Online stores** | WooCommerce and Shopify setup and customisation |
+| 📊 | **Business software** | CRMs, admin panels, dashboards and client portals |
+| 📱 | **Mobile apps** | Android and iOS apps with Kotlin, Swift and Flutter, plus installable web apps |
+| 🐧 | **Servers** | Linux administration, VPS setup and deployment |
+
+## 🏗️ Things I've built
+
+- **CRM interface** covering leads, follow-ups, fees, branches and reports
+- **Operations and maintenance app** with daily tasks, inspections and fault reporting, usable offline
+- **Client app** in Flutter with secure login and push notifications
+- **Business and institute websites** in Astro, HTML and PHP
 
 ## 🛠️ Tech stack
 
@@ -33,6 +58,10 @@
   <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery" />
+  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" />
 </p>
 
 **CMS &amp; E-commerce**
@@ -46,13 +75,21 @@
 **Mobile**
 
 <p>
+  <img src="https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black" alt="Android Studio" />
+  <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS" />
+  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
+  <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA" />
 </p>
 
 **Database &amp; Cloud**
 
 <p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
   <img src="https://img.shields.io/badge/Supabase-1C1C1C?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
 </p>
@@ -66,8 +103,18 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-## 📊 GitHub stats
+## 📊 GitHub activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iamprasunpal&theme=tokyonight" alt="Contributions over the last year" />
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=iamprasunpal&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+<p align="center"><b>Thanks for visiting! ⭐</b></p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,100:7c3aed&height=110&section=footer" alt="" />
 </p>
