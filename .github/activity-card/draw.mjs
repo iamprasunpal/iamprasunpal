@@ -44,19 +44,22 @@ async function ask(query, variables) {
 /** The date and time in TIME_ZONE, kept in the UTC fields of a Date. */
 export const localTime = (now) => new Date(`${now.toLocaleString('sv-SE', { timeZone: TIME_ZONE }).replace(' ', 'T')}Z`);
 
-export async function load(login) {
+export async function load(login, today) {
+  // Without exact dates, GitHub stops at midnight UTC and leaves out the latest hours.
+  const from = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth() - 11, 1)).toISOString();
+  const to = `${today.toISOString().slice(0, 10)}T23:59:59Z`;
   const user = await ask(
-    `query ($login: String!) {
+    `query ($login: String!, $from: DateTime!, $to: DateTime!) {
       user(login: $login) {
         login name location createdAt
         repositories(privacy: PUBLIC, ownerAffiliations: OWNER) { totalCount }
-        contributionsCollection {
+        contributionsCollection(from: $from, to: $to) {
           contributionYears
           contributionCalendar { weeks { contributionDays { date contributionCount } } }
         }
       }
     }`,
-    { login },
+    { login, from, to },
   );
 
   // GitHub gives at most one year at a time.
@@ -143,5 +146,6 @@ ${columns.join('\n')}
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const [file, login = process.env.GITHUB_REPOSITORY_OWNER] = process.argv.slice(2);
   if (!file || !login || !process.env.GITHUB_TOKEN) throw new Error('Usage: GITHUB_TOKEN=... node draw.mjs file.svg username');
-  writeFileSync(file, draw(await load(login), localTime(new Date())));
+  const today = localTime(new Date());
+  writeFileSync(file, draw(await load(login, today), today));
 }
