@@ -112,7 +112,7 @@ I'm a full-stack developer from Kolkata, India. I build websites, online stores,
 ## 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iamprasunpal&theme=tokyonight" alt="Contributions over the last year" />
+  <img src="https://raw.githubusercontent.com/iamprasunpal/iamprasunpal/card/activity.svg" alt="Contributions, public repos and activity over the last year" />
 </p>
 
 <p align="center">
