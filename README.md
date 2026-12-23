@@ -24,6 +24,7 @@ I'm a full-stack developer from Kolkata, India. I build websites, online stores,
 
 - **[php-pwa-starter](https://github.com/iamprasunpal/php-pwa-starter)**: a starting point for PHP and MySQL apps that people can install on their phone, with login, password reset and an offline page
 - **[vps-setup-scripts](https://github.com/iamprasunpal/vps-setup-scripts)**: turns a fresh Ubuntu server into a secure home for PHP websites, with HTTPS and daily backups
+- **[laravel-invoice-api](https://github.com/iamprasunpal/laravel-invoice-api)**: a Laravel API for GST invoices in India, with tax worked out for you, invoice numbers without gaps, payments and PDFs
 
 ## 💡 What I do
 
@@ -115,7 +116,7 @@ I'm a full-stack developer from Kolkata, India. I build websites, online stores,
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=iamprasunpal&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=iamprasunpal&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata" alt="GitHub contribution streak" />
 </p>
 
 <p align="center"><b>Thanks for visiting! ⭐</b></p>
