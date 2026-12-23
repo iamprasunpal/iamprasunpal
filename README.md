@@ -20,6 +20,11 @@ I'm a full-stack developer from Kolkata, India. I build websites, online stores,
 - 🧩 I work across the whole project: design, frontend, backend, database and deployment
 - 🗓️ On GitHub since **2016**
 
+## 🚀 Open source projects
+
+- **[php-pwa-starter](https://github.com/iamprasunpal/php-pwa-starter)**: a starting point for PHP and MySQL apps that people can install on their phone, with login, password reset and an offline page
+- **[vps-setup-scripts](https://github.com/iamprasunpal/vps-setup-scripts)**: turns a fresh Ubuntu server into a secure home for PHP websites, with HTTPS and daily backups
+
 ## 💡 What I do
 
 | | Service | Details |
