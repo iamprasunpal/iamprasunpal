@@ -1,0 +1,38 @@
+name: Activity card
+
+# Redraws the card every 3 hours and saves it on the "card" branch.
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/**']
+
+permissions:
+  contents: write
+
+concurrency: activity-card
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Draw the card
+        run: node .github/activity-card/draw.mjs "$RUNNER_TEMP/activity.svg"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save it if it changed
+        run: |
+          if git fetch -q --depth=1 origin card && git show FETCH_HEAD:activity.svg | cmp -s - "$RUNNER_TEMP/activity.svg"; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          # The branch only ever holds the newest card, so the repo doesn't grow.
+          git switch -q --orphan card
+          cp "$RUNNER_TEMP/activity.svg" activity.svg
+          git add activity.svg
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -q -m "Update the activity card"
+          git push -q --force origin card
